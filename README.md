@@ -1,4 +1,4 @@
-#Git Practical
+# Git Practical
 
 ## Student Information
 - **Student Name:** Vardhan
