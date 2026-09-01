@@ -3,10 +3,10 @@
 ## Project Information
 
 - **Project Title:** Interactive Web Application & Data Analytics Dashboard
-- **Student Name:** Alex Morgan
+- **Student Name:** Vardhan Tengse 
 - **Roll Number:** CS-2026-084
-- **Class:** B.Tech Computer Science & Engineering (Semester VI)
-- **GitHub Username:** `alexmorgan-dev`
+- **Class:** B.Sc DS
+- **GitHub Username:** `vardhantengse`
 
 ---
 
